@@ -1,5 +1,3 @@
-# ... existing code ...
-
 import sqlite3
 
 class VotingApp:
@@ -51,5 +49,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
-# ... existing code ...
